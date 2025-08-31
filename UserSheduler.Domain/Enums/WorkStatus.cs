@@ -1,0 +1,8 @@
+﻿namespace UserSheduler.Domain.Enums;
+
+public enum WorkStatus : byte
+{
+    Waiting = 0,
+    InProgress = 1,
+    Completed = 2,
+}

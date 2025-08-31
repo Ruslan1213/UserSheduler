@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{21C0106A-4812-49D0-9937-56ABCD7CAECB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserSheduler.Api", "UserSheduler\UserSheduler.Api.csproj", "{245165CC-2CB7-91FA-5E66-AEBFA10AB58C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserSheduler.Application", "UserSheduler.Application\UserSheduler.Application.csproj", "{A6880942-2BDE-E29C-62A9-63FB39070F13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserSheduler.Domain", "UserSheduler.Domain\UserSheduler.Domain.csproj", "{50C1CD65-E467-CE32-ED76-4BC29037FF4E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserSheduler.Infrastructure", "UserSheduler.Infrastructure\UserSheduler.Infrastructure.csproj", "{CD93F98C-5AE0-4AF9-8531-E480CC896EA6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserSheduler.Application.Tests", "UserSheduler.Tests\UserSheduler.Application.Tests.csproj", "{82075EA4-8F14-4F6D-9093-DF95444CAF0D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{21C0106A-4812-49D0-9937-56ABCD7CAECB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21C0106A-4812-49D0-9937-56ABCD7CAECB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21C0106A-4812-49D0-9937-56ABCD7CAECB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21C0106A-4812-49D0-9937-56ABCD7CAECB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{245165CC-2CB7-91FA-5E66-AEBFA10AB58C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{245165CC-2CB7-91FA-5E66-AEBFA10AB58C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{245165CC-2CB7-91FA-5E66-AEBFA10AB58C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{245165CC-2CB7-91FA-5E66-AEBFA10AB58C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6880942-2BDE-E29C-62A9-63FB39070F13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6880942-2BDE-E29C-62A9-63FB39070F13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6880942-2BDE-E29C-62A9-63FB39070F13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6880942-2BDE-E29C-62A9-63FB39070F13}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50C1CD65-E467-CE32-ED76-4BC29037FF4E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50C1CD65-E467-CE32-ED76-4BC29037FF4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50C1CD65-E467-CE32-ED76-4BC29037FF4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50C1CD65-E467-CE32-ED76-4BC29037FF4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD93F98C-5AE0-4AF9-8531-E480CC896EA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD93F98C-5AE0-4AF9-8531-E480CC896EA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD93F98C-5AE0-4AF9-8531-E480CC896EA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD93F98C-5AE0-4AF9-8531-E480CC896EA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82075EA4-8F14-4F6D-9093-DF95444CAF0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82075EA4-8F14-4F6D-9093-DF95444CAF0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82075EA4-8F14-4F6D-9093-DF95444CAF0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82075EA4-8F14-4F6D-9093-DF95444CAF0D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C197B6AB-4287-4852-BAC4-A5F613EB55EA}
+	EndGlobalSection
+EndGlobal
